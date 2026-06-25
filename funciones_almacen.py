@@ -4,12 +4,12 @@ def cargar_productos_iniciales():
     según la ubicación dada por el enunciado.
     """
 
-    productos = []
-
-    productos.append({"nombre": "botellas", "cantidad": 10, "fila": 1, "columna": 2})
-    productos.append({"nombre": "frascos", "cantidad": 8, "fila": 1, "columna": 4})
-    productos.append({"nombre": "fideos", "cantidad": 15, "fila": 2, "columna": 3})
-    productos.append({"nombre": "leche", "cantidad": 12, "fila": 3, "columna": 4})
+    productos = [
+        {"nombre": "botellas", "cantidad": 10, "fila": 1, "columna": 2},
+        {"nombre": "frascos", "cantidad": 8, "fila": 1, "columna": 4},
+        {"nombre": "fideos", "cantidad": 15, "fila": 2, "columna": 3},
+        {"nombre": "leche", "cantidad": 12, "fila": 3, "columna": 4}
+    ]
 
     return productos
 
