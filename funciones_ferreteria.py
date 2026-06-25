@@ -6,36 +6,32 @@ def cargar_estanteria():
     el milímetro y la cantidad.
     """
 
-    estanteria = []
-
-    fila1 = []
-    fila1.append({"tipo": "tornillo", "mm": "to12", "cantidad": 65})
-    fila1.append({"tipo": "tornillo", "mm": "to16", "cantidad": 86})
-    fila1.append({"tipo": "tornillo", "mm": "to20", "cantidad": 65})
-    fila1.append({"tipo": "tornillo", "mm": "to25", "cantidad": 45})
-
-    fila2 = []
-    fila2.append({"tipo": "tornillo", "mm": "to30", "cantidad": 68})
-    fila2.append({"tipo": "tornillo", "mm": "to35", "cantidad": 73})
-    fila2.append({"tipo": "tornillo", "mm": "to40", "cantidad": 85})
-    fila2.append({"tipo": "tornillo", "mm": "to45", "cantidad": 89})
-
-    fila3 = []
-    fila3.append({"tipo": "tarugo", "mm": "ta4", "cantidad": 58})
-    fila3.append({"tipo": "tarugo", "mm": "ta5", "cantidad": 48})
-    fila3.append({"tipo": "tarugo", "mm": "ta6", "cantidad": 64})
-    fila3.append({"tipo": "tarugo", "mm": "ta7", "cantidad": 96})
-
-    fila4 = []
-    fila4.append({"tipo": "tarugo", "mm": "ta8", "cantidad": 36})
-    fila4.append({"tipo": "tarugo", "mm": "ta10", "cantidad": 72})
-    fila4.append({"tipo": "tarugo", "mm": "ta12", "cantidad": 78})
-    fila4.append({"tipo": "tarugo", "mm": "ta14", "cantidad": 71})
-
-    estanteria.append(fila1)
-    estanteria.append(fila2)
-    estanteria.append(fila3)
-    estanteria.append(fila4)
+    estanteria = [
+        [
+            {"tipo": "tornillo", "mm": "to12", "cantidad": 65},
+            {"tipo": "tornillo", "mm": "to16", "cantidad": 86},
+            {"tipo": "tornillo", "mm": "to20", "cantidad": 65},
+            {"tipo": "tornillo", "mm": "to25", "cantidad": 45}
+        ],
+        [
+            {"tipo": "tornillo", "mm": "to30", "cantidad": 68},
+            {"tipo": "tornillo", "mm": "to35", "cantidad": 73},
+            {"tipo": "tornillo", "mm": "to40", "cantidad": 85},
+            {"tipo": "tornillo", "mm": "to45", "cantidad": 89}
+        ],
+        [
+            {"tipo": "tarugo", "mm": "ta4", "cantidad": 58},
+            {"tipo": "tarugo", "mm": "ta5", "cantidad": 48},
+            {"tipo": "tarugo", "mm": "ta6", "cantidad": 64},
+            {"tipo": "tarugo", "mm": "ta7", "cantidad": 96}
+        ],
+        [
+            {"tipo": "tarugo", "mm": "ta8", "cantidad": 36},
+            {"tipo": "tarugo", "mm": "ta10", "cantidad": 72},
+            {"tipo": "tarugo", "mm": "ta12", "cantidad": 78},
+            {"tipo": "tarugo", "mm": "ta14", "cantidad": 71}
+        ]
+    ]
 
     return estanteria
 
